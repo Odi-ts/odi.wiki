@@ -1,5 +1,5 @@
 ## [0.4.0 (February 2019)](https://github.com/Odi-ts/odi/milestone/2)
-* [] Full SSR Support
+* [ ] Full SSR Support
    * [ ] Dynamic client code compilation
    * [ ] Assets importing
 
