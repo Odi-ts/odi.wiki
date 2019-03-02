@@ -1,11 +1,13 @@
 ## [0.4.0 (February 2019)](https://github.com/Odi-ts/odi/milestone/2)
-* [X] Workers API
-* [X] Transactions and WebSockets review
-* [ ] Full SSR Support
+* [] Full SSR Support
    * [ ] Dynamic client code compilation
    * [ ] Assets importing
-* [ ] Update docs
-* [ ] Create Odi landing page
+
+## [0.3.5 (February 2019)](https://github.com/Odi-ts/odi/milestone/2)
+* [X] Workers API
+* [X] Transactions and WebSockets review
+* [X] Update docs
+* [X] Create Odi landing page
 
 ## [0.3.0 (January 2019)](https://github.com/Odi-ts/odi/milestone/1)
 * [X] CLI module
